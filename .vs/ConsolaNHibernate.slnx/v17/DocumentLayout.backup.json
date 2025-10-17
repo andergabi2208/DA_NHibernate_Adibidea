@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ander\\Downloads\\9-ConsolaNHibernateAdibidea\\ConsolaNHibernate\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EACEB5AD-2AF0-4DF8-BEF5-16AC6BFFC5B4}|ConsolaNHibernate\\ConsolaNHibernate.csproj|C:\\Users\\ander\\Downloads\\9-ConsolaNHibernateAdibidea\\ConsolaNHibernate\\consolanhibernate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EACEB5AD-2AF0-4DF8-BEF5-16AC6BFFC5B4}|ConsolaNHibernate\\ConsolaNHibernate.csproj|solutionrelative:consolanhibernate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EACEB5AD-2AF0-4DF8-BEF5-16AC6BFFC5B4}|ConsolaNHibernate\\ConsolaNHibernate.csproj|c:\\users\\ander\\downloads\\9-consolanhibernateadibidea\\consolanhibernate\\consolanhibernate\\nhibernatehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EACEB5AD-2AF0-4DF8-BEF5-16AC6BFFC5B4}|ConsolaNHibernate\\ConsolaNHibernate.csproj|solutionrelative:consolanhibernate\\nhibernatehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NHibernateHelper.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\Downloads\\9-ConsolaNHibernateAdibidea\\ConsolaNHibernate\\ConsolaNHibernate\\NHibernateHelper.cs",
+              "RelativeDocumentMoniker": "ConsolaNHibernate\\NHibernateHelper.cs",
+              "ToolTip": "C:\\Users\\ander\\Downloads\\9-ConsolaNHibernateAdibidea\\ConsolaNHibernate\\ConsolaNHibernate\\NHibernateHelper.cs",
+              "RelativeToolTip": "ConsolaNHibernate\\NHibernateHelper.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAQwCkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:01:26.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\Downloads\\9-ConsolaNHibernateAdibidea\\ConsolaNHibernate\\ConsolaNHibernate\\Program.cs",
+              "RelativeDocumentMoniker": "ConsolaNHibernate\\Program.cs",
+              "ToolTip": "C:\\Users\\ander\\Downloads\\9-ConsolaNHibernateAdibidea\\ConsolaNHibernate\\ConsolaNHibernate\\Program.cs",
+              "RelativeToolTip": "ConsolaNHibernate\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T11:59:18.25Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
